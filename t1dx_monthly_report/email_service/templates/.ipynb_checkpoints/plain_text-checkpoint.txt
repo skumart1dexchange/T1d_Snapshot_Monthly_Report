@@ -1,0 +1,30 @@
+Hello,
+
+Publish Date: {{ publish_date }}
+Environment: QI Production
+
+Summary Metrics:
+- Number of Centers that provided data for PRODUCTION (MAPPED): {{ production_centers_count }}
+- Number of Centers that provided data for ONBOARDING (DEVELOPMENT AND VALIDATION): {{ onboarding_centers_count }}
+- Number of unique patients available in PRODUCTION:
+    - T1D: {{ unique_t1d_patients }}
+    - T2D: {{ unique_t2d_patients }}
+- Number of 'Current' patients available in PRODUCTION:
+    - Current T1D: at least 1 visit in the past 1 year {{ current_t1d_patients }}
+    - Current T2D: at least 1 visit in the past 2 years {{ current_t2d_patients }}
+- Total Storage used in PRODUCTION:
+    - T1D: {{ storage_t1d }} GB
+    - T2D: {{ storage_t2d }} GB
+- Total files (item count) in PRODUCTION:
+    - T1D: {{ files_t1d }}
+    - T2D: {{ files_t2d }}
+
+Attachment:
+- Separate worksheets for T1D and T2D
+- List of centers and patient count (all) that shared their data in the past 6 months (table with Rows of Centers, and Columns of Months, with 'Yes' marked on the corresponding month for the center)
+
+Centers with Errors:
+{{ error_details_text }}
+
+Regards,
+Data Engineering Team

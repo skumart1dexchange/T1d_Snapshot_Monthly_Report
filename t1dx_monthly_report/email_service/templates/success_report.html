@@ -1,0 +1,46 @@
+<html>
+<body>
+<p>Hello,</p>
+
+<p><strong>Publish Date:</strong> {{ publish_date }}</p>
+<p><strong>Environment:</strong> QI Production</p>
+
+<h3>Summary Metrics:</h3>
+<ul>
+  <li>Number of Centers that provided data for PRODUCTION (MAPPED): {{ production_centers_count }}</li>
+  <li>Number of Centers that provided data for ONBOARDING (DEVELOPMENT AND VALIDATION): {{ onboarding_centers_count }}</li>
+  <li>Number of unique patients available in PRODUCTION:
+    <ul>
+      <li>T1D: {{ unique_t1d_patients }}</li>
+      <li>T2D: {{ unique_t2d_patients }}</li>
+    </ul>
+  </li>
+  <li>Number of 'Current' patients available in PRODUCTION:
+    <ul>
+      <li>Current T1D: at least 1 visit in the past 1 year {{ current_t1d_patients }}</li>
+      <li>Current T2D: at least 1 visit in the past 2 years {{ current_t2d_patients }}</li>
+    </ul>
+  </li>
+  <li>Total Storage used in PRODUCTION:
+    <ul>
+      <li>T1D: {{ storage_t1d }} GB</li>
+      <li>T2D: {{ storage_t2d }} GB</li>
+    </ul>
+  </li>
+  <li>Total files (item count) in PRODUCTION:
+    <ul>
+      <li>T1D: {{ files_t1d }}</li>
+      <li>T2D: {{ files_t2d }}</li>
+    </ul>
+  </li>
+</ul>
+
+<h3>Attachment:</h3>
+<ul>
+  <li>Separate worksheets for T1D and T2D</li>
+  <li>List of centers and patient count (all) that shared their data in the past 6 months (table with Rows of Centers, and Columns of Months, with 'Yes' marked on the corresponding month for the center)</li>
+</ul>
+
+<p>Regards,<br>Data Engineering Team</p>
+</body>
+</html>
